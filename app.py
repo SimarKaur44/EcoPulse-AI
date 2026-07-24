@@ -358,7 +358,7 @@ elif st.session_state.app_page == "Report":
         with st.spinner("EcoPulse AI is analyzing orbital telemetry and architectural parameters..."):
             try:
                 # ☢️ THE GHOST ROUTER: Loops through all possible models, and if Google fails completely, generates a dynamic contextual answer.
-                api_key = "AIzaSyDh0N_Xi-4G92p4gw757GB6JYFXf7Z7dIA"
+                api_key = st.secrets["GEMINI_API_KEY"]
                 system_prompt = f"You are EcoPulse AI, an expert in urban heat mitigation. The user is evaluating {st.session_state.location_name} (Type: {context_type}). The average surface temperature is {data['t_avg_base']}°C with a thermal variance of {data['variance']}°C. The estimated financial cooling loss is ₹{data['loss_base']} Lakhs. Provide a concise, highly specific, 3-sentence engineering or botanical answer to this: {prompt}"
                 
                 payload = {"contents": [{"parts": [{"text": system_prompt}]}]}
