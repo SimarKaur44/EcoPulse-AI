@@ -115,7 +115,7 @@ The mitigation interface is intended for scenario exploration and should not be 
 
 ## Recognition and Presentation
 <p align="center">
-  <img src="assets/ideathon-award.jpg" width="48%">
+  <img src="assets/ideathon-award (2).jpg" width="48%">
   <br>
   <em>Ideathon 2.0 and AI Summit 2026</em>
 </p>
