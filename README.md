@@ -7,6 +7,11 @@
 EcoPulse AI is a remote sensing and geospatial intelligence project investigating the relationship between vegetation, land surface temperature and urban development. It evolved from exploratory satellite-based case studies into an interactive prototype for understanding urban thermal patterns and exploring potential heat mitigation strategies.
 
 > Can a landscape appear green from space and still exhibit elevated surface temperatures?
+<p align="center">
+  <img src="assets/ecopulse-dashboard.webp" width="100%">
+  <br>
+  <em>EcoPulse AI — Interactive urban thermal intelligence dashboard</em>
+</p>
 
 ---
 
@@ -19,6 +24,12 @@ Rather than beginning with a predefined application, the project evolved through
 ### Stage 1 -> Knowledge Park II, Greater Noida
 
 The initial case study investigated land surface temperature variations across a relatively small urban area during peak summer.
+
+<p align="center">
+  <img src="assets/knowledge-park-thermal-map.webp" width="85%">
+  <br>
+  <em>Satellite-derived land surface temperature patterns across Knowledge Park II, Greater Noida.</em>
+</p>
 
 | Parameter | Estimated value |
 |---|---:|
@@ -35,6 +46,12 @@ These values represent satellite-derived land surface temperatures, not ambient 
 The investigation was subsequently extended to my university campus, where an approximately 3°C spatial temperature difference was observed.
 
 This second case study explored thermal heterogeneity at a more local scale and motivated the development of a tool that could make such spatial patterns easier to investigate and communicate.
+
+<p align="center">
+  <img src="assets/campus-thermal-map.webp" width="85%">
+  <br>
+  <em>Local-scale thermal variation across the university campus.</em>
+</p>
 
 ### Stage 3 -> Exploring the Dry Green Concept
 
@@ -77,6 +94,12 @@ The thermal and spectral observations provide complementary information about ur
 
 The thermal-financial decision-support model represents a proposed extension of the project.
 
+<p align="center">
+  <img src="assets/methodology.webp" width="95%">
+  <br>
+  <em>EcoPulse AI — Remote sensing and spatial analysis workflow.</em>
+</p>
+
 ## Interactive Dashboard
 
 The EcoPulse prototype demonstrates an interface for:
@@ -91,6 +114,11 @@ The EcoPulse prototype demonstrates an interface for:
 The mitigation interface is intended for scenario exploration and should not be interpreted as a validated physical prediction of real-world cooling.
 
 ## Recognition and Presentation
+<p align="center">
+  <img src="assets/ideathon-award.jpg" width="48%">
+  <br>
+  <em>Ideathon 2.0 and AI Summit 2026</em>
+</p>
 
 ### Ideathon 2.0 — Winner
 
